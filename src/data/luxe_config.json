@@ -1,0 +1,81 @@
+{
+  "name": "Luxe Obsidian Studio",
+  "description": "Η απόλυτη εμπειρία ομορφιάς σε ένα περιβάλλον απαράμιλλης αισθητικής. Εξειδικευμένες υπηρεσίες που αναδεικνύουν τη φυσική σας λάμψη με την υπογραφή της πολυτέλειας.",
+  "contact": {
+    "email": "concierge@luxeobsidian.com",
+    "phone": "+30 210 9876543",
+    "address": "Κολωνάκι, Αθήνα",
+    "socials": {
+      "instagram": "https://instagram.com/luxe.obsidian",
+      "facebook": "https://facebook.com/luxe.obsidian",
+      "tiktok": "https://tiktok.com/@luxe.obsidian"
+    }
+  },
+  "theme": {
+    "mode": "dark",
+    "style": "darkluxe",
+    "typography": "serif",
+    "colors": {
+      "primary": "#D4AF37",
+      "primaryForeground": "#000000",
+      "secondary": "#0A0A0A",
+      "accent": "#1A1A1A",
+      "background": "#080808",
+      "foreground": "#F5F5F7"
+    }
+  },
+  "features": {
+    "tagline": "The Pinnacle of Beauty",
+    "heroTitle": "Uncompromising <br/> Elegance",
+    "servicesHeader": "Signature Collection",
+    "testimonialsTitle": "Client Praise",
+    "booking": {
+      "enabled": true,
+      "serviceName": "Signature Services",
+      "days_ahead": 30,
+      "working_days": [1, 2, 3, 4, 5],
+      "services": [
+        {
+          "id": 1,
+          "name": "Diamond Glow Facial",
+          "price": "120€",
+          "duration": "90 mins",
+          "description": "Μια αναζωογονητική εμπειρία με σκόνη διαμαντιού για βαθύ καθαρισμό και άμεση λάμψη."
+        },
+        {
+          "id": 2,
+          "name": "Silk Lash Extensions",
+          "price": "85€",
+          "duration": "120 mins",
+          "description": "Τοποθέτηση βλεφαρίδων με την τεχνική One-by-One για ένα απόλυτα φυσικό και πυκνό αποτέλεσμα."
+        },
+        {
+          "id": 3,
+          "name": "Obsidian Manicure",
+          "price": "45€",
+          "duration": "60 mins",
+          "description": "Boutique περιποίηση άκρων με signature προϊόντα και χαλαρωτικό μασάζ."
+        }
+      ]
+    },
+    "chatBot": {
+      "enabled": true,
+      "botName": "Luxe Concierge",
+      "welcomeMessage": "Καλωσήλθατε στο Luxe Obsidian Studio. Πώς μπορώ να εξυπηρετήσω την κράτησή σας σήμερα;",
+      "systemInstructions": "You are a high-end concierge. Be extremely polite, formal, and helpful. Use a sophisticated tone."
+    },
+    "reviews": [
+      {
+        "author": "Ελένη Π.",
+        "text": "Η καλύτερη εμπειρία που είχα ποτέ. Ο χώρος είναι μαγικός και η εξυπηρέτηση πέρα από κάθε προσδοκία."
+      },
+      {
+        "author": "Μαρία Κ.",
+        "text": "Απλά η κορυφή στην Αθήνα. Το Diamond Facial μου άλλαξε το δέρμα!"
+      }
+    ]
+  },
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1510519133411-c9998f48ff9d?q=80&w=2070&auto=format&fit=crop"
+  }
+}

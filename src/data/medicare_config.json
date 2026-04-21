@@ -1,0 +1,87 @@
+{
+  "name": "MediCare Pro Studio",
+  "description": "Ολοκληρωμένες ιατρικές υπηρεσίες με επίκεντρο τον άνθρωπο. Σύγχρονος εξοπλισμός και εξειδικευμένο προσωπικό για την απόλυτη φροντίδα της υγείας σας.",
+  "contact": {
+    "email": "info@medicarepro.gr",
+    "phone": "+30 210 1234567",
+    "address": "Λεωφόρος Κηφισίας 124, Αθήνα",
+    "socials": {
+      "instagram": "https://instagram.com/medicare.pro",
+      "facebook": "https://facebook.com/medicare.pro"
+    }
+  },
+  "theme": {
+    "mode": "light",
+    "style": "medicare",
+    "typography": "sans-serif",
+    "colors": {
+      "primary": "#0891B2",
+      "primaryForeground": "#FFFFFF",
+      "secondary": "#F8FAFC",
+      "accent": "#0E7490",
+      "background": "#FFFFFF",
+      "foreground": "#1E293B"
+    }
+  },
+  "features": {
+    "tagline": "Quality Healthcare",
+    "heroTitle": "Η δική σας υγεία, <br/> προτεραιότητά μας.",
+    "servicesHeader": "Οι Υπηρεσίες μας",
+    "testimonialsTitle": "Patients' Perspective",
+    "booking": {
+      "enabled": true,
+      "serviceName": "Ιατρικό Ραντεβού",
+      "days_ahead": 14,
+      "working_days": [1, 2, 3, 4, 5],
+      "services": [
+        {
+          "id": 1,
+          "name": "Γενικός Έλεγχος (Check-up)",
+          "price": "50€",
+          "duration": "30 mins",
+          "description": "Πλήρης κλινική εξέταση και αξιολόγηση ιστορικού για τη διατήρηση της υγείας σας."
+        },
+        {
+          "id": 2,
+          "name": "Διαγνωστική Υπερηχογραφία",
+          "price": "80€",
+          "duration": "45 mins",
+          "description": "Απεικονιστικός έλεγχος με χρήση τεχνολογίας αιχμής για ακριβή διάγνωση."
+        },
+        {
+          "id": 3,
+          "name": "Προληπτική Οδοντιατρική",
+          "price": "40€",
+          "duration": "40 mins",
+          "description": "Καθαρισμός και έλεγχος στοματικής υγείας για ένα λαμπερό και υγιές χαμόγελο."
+        }
+      ]
+    },
+    "chatBot": {
+      "enabled": true,
+      "botName": "MediCare Assistant",
+      "welcomeMessage": "Καλωσήλθατε στο MediCare Pro. Πώς μπορώ να σας βοηθήσω με το ιατρικό σας ραντεβού σήμερα;",
+      "model": "claude-haiku-4-5",
+      "knowledge": {
+        "areas": "Αθήνα, Λ. Κηφισίας",
+        "specialty": "Ολοκληρωμένες ιατρικές υπηρεσίες",
+        "pricing": "Από 40€ (Καλύπτονται ιδιωτικές ασφάλειες)",
+        "fullDescription": "Ολοκληρωμένες ιατρικές υπηρεσίες με επίκεντρο τον άνθρωπο. Σύγχρονος εξοπλισμός και εξειδικευμένο προσωπικό για την απόλυτη φροντίδα της υγείας σας."
+      },
+      "systemInstructions": "You are a professional medical assistant. Be helpful, concise, and prioritize patient safety."
+    },
+    "reviews": [
+      {
+        "author": "Γεώργιος Δ.",
+        "text": "Εξαιρετική εμπειρία. Ο γιατρός ήταν πολύ σχολαστικός και το προσωπικό ευγενέστατο. Το ιατρείο είναι πεντακάθαρο."
+      },
+      {
+        "author": "Αικατερίνη Μ.",
+        "text": "Εμπιστεύομαι το MediCare για όλη την οικογένειά μου. Η οργάνωση των ραντεβού είναι άψογη."
+      }
+    ]
+  },
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070&auto=format&fit=crop"
+  }
+}

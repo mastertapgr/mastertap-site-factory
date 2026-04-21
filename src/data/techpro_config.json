@@ -1,0 +1,86 @@
+{
+  "name": "Expert Electricians 24/7",
+  "description": "Άμεση ανταπόκριση σε κάθε ηλεκτρολογική βλάβη. Εξειδικευμένοι τεχνικοί με πολυετή εμπειρία, έτοιμοι να λύσουν το πρόβλημά σας σε όλη την Αττική.",
+  "contact": {
+    "email": "sos@techpro-services.gr",
+    "phone": "+30 210 999 8888",
+    "address": "Περιστέρι, Αθήνα",
+    "socials": {
+      "facebook": "https://facebook.com/techpro.sos"
+    }
+  },
+  "theme": {
+    "mode": "dark",
+    "style": "techpro",
+    "typography": "sans-serif",
+    "colors": {
+      "primary": "#F97316",
+      "primaryForeground": "#FFFFFF",
+      "secondary": "#334155",
+      "accent": "#EA580C",
+      "background": "#0F172A",
+      "foreground": "#FFFFFF"
+    }
+  },
+  "features": {
+    "tagline": "24/7 Emergency Technical Services",
+    "heroTitle": "ΛΥΣΕΙΣ ΓΙΑ ΚΑΘΕ <br/> <span class='text-[#F97316]'>ΤΕΧΝΙΚΟ</span> <br/> ΠΡΟΒΛΗΜΑ.",
+    "servicesHeader": "Εξειδικευμένες Υπηρεσίες",
+    "testimonialsTitle": "What our clients say",
+    "booking": {
+      "enabled": false,
+      "serviceName": "Άμεση Κλήση",
+      "days_ahead": 14,
+      "working_days": [0, 1, 2, 3, 4, 5, 6],
+      "services": [
+        {
+          "id": 1,
+          "name": "Ηλεκτρολογικές Βλάβες",
+          "price": "Από 30€",
+          "duration": "24/7",
+          "description": "Αποκατάσταση βραχυκυκλωμάτων, αλλαγή πινάκων και έλεγχος δικτύου."
+        },
+        {
+          "id": 2,
+          "name": "Επείγουσα Υπηρεσία SOS",
+          "price": "Άμεση Εκτίμηση",
+          "duration": "Εντός 30'",
+          "description": "Έκτακτη ανταπόκριση για κρίσιμες βλάβες που απαιτούν άμεση επέμβαση."
+        },
+        {
+          "id": 3,
+          "name": "Εγκαταστάσεις & Συντήρηση",
+          "price": "Κατόπιν Συνεννόησης",
+          "duration": "Προγραμματισμένο",
+          "description": "Πιστοποιημένη εγκατάσταση συσκευών και προληπτική συντήρηση εξοπλισμού."
+        }
+      ]
+    },
+    "chatBot": {
+      "enabled": true,
+      "botName": "TechPro SOS",
+      "welcomeMessage": "Χρειάζεστε άμεση τεχνική βοήθεια; Πείτε μου το πρόβλημα ή καλέστε μας στο 210 999 8888.",
+      "model": "claude-haiku-4-5",
+      "knowledge": {
+        "areas": "Όλη η Αττική & Προάστια",
+        "specialty": "Ηλεκτρολογικές & Τεχνικές Βλάβες 24/7",
+        "pricing": "Από 30€ (Δωρεάν εκτίμηση τηλεφωνικά)",
+        "fullDescription": "Άμεση ανταπόκριση σε κάθε ηλεκτρολογική βλάβη. Εξειδικευμένοι τεχνικοί με πολυετή εμπειρία, έτοιμοι να λύσουν το πρόβλημά σας σε όλη την Αττική."
+      },
+      "systemInstructions": "You are a professional emergency technical assistant. Be direct, ask for the location and the type of breakdown, and encourage the user to call the emergency number."
+    },
+    "reviews": [
+      {
+        "author": "Νικόλαος Π.",
+        "text": "Ήρθαν σε λιγότερο από μισή ώρα για μια βλάβη στον πίνακα. Πολύ επαγγελματίες και καθαροί στη δουλειά τους."
+      },
+      {
+        "author": "Μαρία Κ.",
+        "text": "Εξαιρετική εξυπηρέτηση και πολύ λογικές τιμές για Κυριακή βράδυ. Τους συστήνω ανεπιφύλακτα."
+      }
+    ]
+  },
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=2070&auto=format&fit=crop"
+  }
+}

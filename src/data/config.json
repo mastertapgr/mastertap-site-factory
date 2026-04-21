@@ -1,0 +1,80 @@
+{
+  "name": "Luxe Service",
+  "images": {
+    "hero": null,
+    "heroPosition": { "pos": "50% 50%", "scale": 1 },
+    "gallery": [null, null, null],
+    "galleryPositions": [null, null, null]
+  },
+  "languages": ["el", "en"],
+  "defaultLanguage": "el",
+  "description": "Άμεση και εγγυημένη λύση σε κάθε υδραυλικό πρόβλημα. 24/7 δίπλα σας....",
+  "contact": {
+    "email": "hello@mastertap.com",
+    "phone": "+30 210 1234567",
+    "address": "Athens, Greece"
+  },
+  "theme": {
+    "mode": "light",
+    "style": "tech",
+    "typography": "modern",
+    "colors": {
+      "primary": "#103710",
+      "primaryForeground": "#FFFFFF",
+      "secondary": "#1A1A1A",
+      "accent": "#E5E5E5",
+      "background": "#FFFFFF",
+      "foreground": "#1A1A1A"
+    },
+    "header": {
+      "urgencyBar": { "show": true, "text": "24/7 EMERGENCY SERVICE AVAILABLE IN ALL AREAS" },
+      "location": { "show": true, "text": "Αττική & Προάστια" },
+      "phone": { "show": true, "label": "Call Now" },
+      "bookingBtn": { "show": true, "text": "Book Online" }
+    }
+  },
+  "features": {
+    "booking": {
+      "enabled": true,
+      "serviceName": "Τεχνική Επίσκεψη",
+      "duration": 60,
+      "steps": [
+        "Επιλογή Βλάβης",
+        "Περιοχή",
+        "Επιλογή Ώρας"
+      ],
+      "services": [
+        {
+          "id": 1776344173858,
+          "name": "νε",
+          "price": "10€",
+          "icon": "Wrench"
+        }
+      ]
+    },
+    "chatBot": {
+      "enabled": true,
+      "botName": { "el": "PlumbAssist", "en": "PlumbAssist" },
+      "welcomeMessage": { 
+        "el": "Γεια σας! Είμαι ο PlumbAssist. Έχετε κάποια διαρροή ή χρειάζεστε εγκατάσταση;",
+        "en": "Hello! I am PlumbAssist. Do you have a leak or need an installation?"
+      },
+      "model": "claude-haiku-4-5",
+      "knowledge": {
+        "areas": { "el": "Αθήνα, Πειραιάς, Προάστια", "en": "Athens and Suburbs" },
+        "specialty": { "el": "Επείγουσες βλάβες 24/7", "en": "Emergency 24/7 Repairs" },
+        "pricing": { "el": "Δωρεάν εκτίμηση στο χώρο σας", "en": "Free onsite estimate" },
+        "fullDescription": {
+          "el": "Εργαζόμαστε για να παρέχουμε την καλύτερη δυνατή εξυπηρέτηση σε κάθε υδραυλικό πρόβλημα.",
+          "en": "We work to provide the best possible service for every plumbing problem."
+        }
+      },
+      "systemInstructions": "You are a professional technical assistant. Be direct and helpful."
+    },
+    "forms": {
+      "enabled": true,
+      "webhookUrl": "https://n8n.example.com/webhook/forms"
+    },
+    "showLanguageSwitcher": true
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "name": "JuliaKoz Beauty Studio",
+  "description": "Μια μοναδική εμπειρία ομορφιάς και περιποίησης στο Αγρίνιο. Συνδυάζουμε την επαγγελματική φροντίδα με την απόλυτη χαλάρωση, προσφέροντας αποτελέσματα που ξεπερνούν τις προσδοκίες σας.",
+  "contact": {
+    "email": "contact@juliakoz.gr",
+    "phone": "698 058 5284",
+    "address": "Εθ. Αντιστάσεως 21, Αγρίνιο 301 31",
+    "socials": {
+      "instagram": "https://www.instagram.com/juliakoz_beauty_studio/",
+      "facebook": "https://www.facebook.com/JuliaKozBeautyStudio",
+      "tiktok": "https://www.tiktok.com/@juliakoz",
+      "youtube": "https://www.youtube.com/@juliakoz"
+    },
+    "googleMapsUrl": "https://maps.app.goo.gl/sample-link-juliakoz"
+  },
+  "theme": {
+    "mode": "light",
+    "style": "juliakoz",
+    "typography": "serif",
+    "colors": {
+      "primary": "#C5A059",
+      "primaryForeground": "#FFFFFF",
+      "secondary": "#1C1C1C",
+      "accent": "#FAF9F6",
+      "background": "#FFFFFF",
+      "foreground": "#1C1C1C"
+    }
+  },
+  "features": {
+    "booking": {
+      "enabled": true,
+      "serviceName": "Premium Treatment",
+      "services": [
+        {
+          "id": 1,
+          "name": "Lash Lift & Tint",
+          "price": "45€",
+          "duration": "60'",
+          "icon": "Sparkles",
+          "description": "Φυσική ανόρθωση και βαφή βλεφαρίδων για καθηλωτικό βλέμμα."
+        },
+        {
+          "id": 2,
+          "name": "Brow Lamination",
+          "price": "40€",
+          "duration": "45'",
+          "icon": "User",
+          "description": "Ημιμόνιμο φορμάρισμα φρυδιών για τέλειο σχήμα και όγκο."
+        },
+        {
+          "id": 3,
+          "name": "Βαθύς Καθαρισμός Προσώπου",
+          "price": "60€",
+          "duration": "90'",
+          "icon": "Coffee",
+          "description": "Αναζωογόνηση και βαθύς καθαρισμός για λαμπερή επιδερμίδα."
+        },
+        {
+          "id": 4,
+          "name": "Extensions Βλεφαρίδων",
+          "price": "75€",
+          "duration": "120'",
+          "icon": "Sparkles",
+          "description": "Τοποθέτηση βλεφαρίδων τρίχα-τρίχα για μέγιστο όγκο και μήκος."
+        }
+      ]
+    },
+    "chatBot": {
+      "enabled": true,
+      "botName": "Beauty Assistant",
+      "welcomeMessage": "Καλώς ήρθατε στο JuliaKoz Beauty Studio! Είμαι ο ψηφιακός σας βοηθός. Πώς μπορώ να σας φροντίσω σήμερα;",
+      "knowledge": {
+        "areas": "Αγρίνιο και γύρω περιοχές",
+        "specialty": "Lash Lift, Brow Lamination, Καθαρισμός Προσώπου",
+        "pricing": "Ανταγωνιστικές τιμές με premium υλικά",
+        "owner": "Τζούλια (Επαγγελματίας αισθητικός)",
+        "vibe": "Χαλαρωτικό περιβάλλον, επαγγελματισμός, φιλική εξυπηρέτηση"
+      },
+      "avatarUrl": "/avatars/beauty-assistant.png",
+      "model": "claude-sonnet-4-6"
+    },
+    "reviews": [
+      {
+        "author": "Despoina Skiada",
+        "text": "Εξαιρετική εμπειρία! Έκανα lash lift και brow lamination και το αποτέλεσμα ξεπέρασε τις προσδοκίες μου! Ο χώρος ήταν καθαρός, προσεγμένος και χαλαρωτικός.",
+        "rating": 5
+      },
+      {
+        "author": "Ιωάννα Μαλαίνου",
+        "text": "Η Τζούλια εκτός από άψογη επαγγελματίας είναι και πάρα πολύ καλός άνθρωπος, φιλική και γλυκιά κοπέλα. 100% ικανοποιημένη.",
+        "rating": 5
+      },
+      {
+        "author": "Vasilina Prv",
+        "text": "Μια εξαιρετική επαγγελματίας με όλη την σημασία της λέξης! Έμεινα πολύ ευχαριστημένη σε όλα. Είναι απλά η καλύτερη!",
+        "rating": 5
+      }
+    ]
+  }
+}
